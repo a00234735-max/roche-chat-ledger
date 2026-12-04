@@ -14,13 +14,11 @@ roche-chat-ledger/
 
 ## 2. 安装步骤
 
-1. 在 GitHub 新建一个公开仓库（如 `roche-chat-ledger`），上传 `manifest.json` 和 `chat-ledger.js`。
-2. 打开 `manifest.json`，把 `entry` 中的 `你的用户名` 改成你自己的 GitHub 用户名。
-3. 在 GitHub 打开 `manifest.json` → 点右上角 **Raw** → 复制 Raw 链接：
+**直接用这条链接**（已经部署好了，不用做任何事）：
    ```txt
-   https://raw.githubusercontent.com/你的用户名/roche-chat-ledger/main/manifest.json
+   https://raw.githubusercontent.com/a00234735-max/roche-chat-ledger/main/manifest.json
    ```
-4. 在 Roche 插件管理中粘贴这一个链接并确认安装。
+在 Roche 插件管理中粘贴这一个链接并确认安装。
 
 ## 3. 首次使用设置
 
