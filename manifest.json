@@ -1,0 +1,15 @@
+{
+  "id": "chat-ledger",
+  "name": "聊天记账本",
+  "version": "1.0.0",
+  "description": "免工具调用、纯 Prompt 格式记账插件。所有角色共用同一份总账本，支持单笔结余与月度账单双视图、自定义初始余额与月预算。",
+  "author": "a00234735-max",
+  "entry": "https://raw.githubusercontent.com/a00234735-max/roche-chat-ledger/main/chat-ledger.js",
+  "hash": "",
+  "permissions": [
+    "memory:read",
+    "character:read",
+    "storage",
+    "ui"
+  ]
+}
